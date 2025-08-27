@@ -3,3 +3,15 @@ uvicorn
 pandas
 pydantic
 pytest
+textstat
+PyMuPDF
+python-multipart
+jinja2
+aiofiles
+transformers
+torch
+nltk
+spacy
+diff-match-patch
+reportlab
+python-docx
